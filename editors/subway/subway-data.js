@@ -11,7 +11,7 @@
    Each character/hoverboard entry has an "available" flag — false
    means it was found in the datamined files but isn't actually
    released in-game yet. The UI hides these by default.
-   Last synced: 2026-12-13T19:43:57.095Z
+   Last synced: 2026-12-14T10:30:04.542Z
 ============================================================ */
 
 var ptSSGData = (function () {
@@ -237,7 +237,7 @@ var ptSSGData = (function () {
     { id: "audrey", name: "Audrey", available: true, outfits: [{"id":"default","name":"Default"}] },
     { id: "billybean", name: "Billy Bean", available: true, outfits: [{"id":"default","name":"Default"}] },
     { id: "ruhi", name: "Ruhi", available: true, outfits: [{"id":"default","name":"Default"}] },
-    { id: "kedi", name: "Kedi", available: true, outfits: [{"id":"default","name":"Default"}] },
+    { id: "kedi", name: "Kedi", available: true, outfits: [{"id":"default","name":"Default"},{"id":"snowGlimpseOutfit","name":"Snow Glimpse Outfit"}] },
     { id: "drflyman", name: "Dr. Flyman", available: true, outfits: [{"id":"default","name":"Default"}] },
     { id: "pumpkinpete", name: "Pumpkin Pete", available: true, outfits: [{"id":"default","name":"Default"}] },
     { id: "logan", name: "Logan", available: true, outfits: [{"id":"default","name":"Default"}] },
@@ -284,7 +284,7 @@ var ptSSGData = (function () {
     { id: "tara", name: "Tara", available: true, outfits: [{"id":"default","name":"Default"}] },
     { id: "henry", name: "Henry", available: true, outfits: [{"id":"default","name":"Default"}] },
     { id: "henrySportySundayOutfit", name: "Henry", available: true, outfits: [{"id":"default","name":"Default"}] },
-    { id: "sunny", name: "Sunny", available: true, outfits: [{"id":"default","name":"Default"}] },
+    { id: "sunny", name: "Sunny", available: true, outfits: [{"id":"default","name":"Default"},{"id":"frostyDripOutfit","name":"Frosty Drip Outfit"}] },
     { id: "eightBallJake", name: "Jake", available: true, outfits: [{"id":"default","name":"Default"}] },
     { id: "bsElegantGirl", name: "Bs Elegant Girl", available: true, outfits: [{"id":"default","name":"Default"}] },
     { id: "bsToughGuy", name: "Bs Tough Guy", available: true, outfits: [{"id":"default","name":"Default"}] },
@@ -345,7 +345,10 @@ var ptSSGData = (function () {
     { id: "wuJadeLing", name: "Wu Jade & Ling", available: true, outfits: [{"id":"default","name":"Default"}] },
     { id: "meihua", name: "Meihua", available: true, outfits: [{"id":"default","name":"Default"},{"id":"baoBaoOutfit","name":"Bao Bao Outfit"}] },
     { id: "queenOfCards", name: "Queen of Cards", available: true, outfits: [{"id":"default","name":"Default"}] },
-    { id: "jimbo", name: "Jimbo", available: true, outfits: [{"id":"default","name":"Default"}] }
+    { id: "jimbo", name: "Jimbo", available: true, outfits: [{"id":"default","name":"Default"}] },
+    { id: "auraBorealis", name: "Aura Borealis", available: true, outfits: [{"id":"default","name":"Default"}] },
+    { id: "flurf", name: "Flurf", available: true, outfits: [{"id":"default","name":"Default"}] },
+    { id: "trino", name: "Trino", available: true, outfits: [{"id":"default","name":"Default"}] }
   ];
 
   var HOVERBOARDS = [
@@ -695,10 +698,15 @@ var ptSSGData = (function () {
     { id: "dynastyDrifter", name: "Dynasty Drifter", available: true, upgrades: [{"id":"doubleJump","name":"Double Jump"},{"id":"lowrider","name":"Lowrider"}] },
     { id: "bambooster", name: "Bambooster", available: true, upgrades: [{"id":"highSpeed","name":"High Speed"}] },
     { id: "nimbusLink", name: "Nimbus Link", available: true, upgrades: [{"id":"default","name":"Default"}] },
-    { id: "clockAndRoll", name: "Clock And Roll", available: true, upgrades: [{"id":"highSpeed","name":"High Speed"}] },
-    { id: "flaBingo", name: "Fla Bingo", available: true, upgrades: [{"id":"default","name":"Default"}] },
+    { id: "royalFlash", name: "Royal Flash", available: true, upgrades: [{"id":"doubleJump","name":"Double Jump"},{"id":"glider","name":"Glider"}] },
     { id: "joker", name: "Joker", available: true, upgrades: [{"id":"highSpeed","name":"High Speed"},{"id":"glider","name":"Glider"}] },
-    { id: "royalFlash", name: "Royal Flash", available: true, upgrades: [{"id":"doubleJump","name":"Double Jump"},{"id":"glider","name":"Glider"}] }
+    { id: "clockAndRoll", name: "Clock and Roll", available: true, upgrades: [{"id":"highSpeed","name":"High Speed"}] },
+    { id: "flaBingo", name: "Fla-Bingo", available: true, upgrades: [{"id":"default","name":"Default"}] },
+    { id: "chillingSlime", name: "Chilling Slime", available: true, upgrades: [{"id":"highSpeed","name":"High Speed"},{"id":"superJump","name":"Super Jump"}] },
+    { id: "freezyBreezy", name: "Freezy Breezy", available: true, upgrades: [{"id":"doubleJump","name":"Double Jump"}] },
+    { id: "icemaker", name: "Icemaker", available: true, upgrades: [{"id":"superJump","name":"Super Jump"},{"id":"highSpeed","name":"High Speed"}] },
+    { id: "knitForSpeed", name: "Knit For Speed", available: true, upgrades: [{"id":"default","name":"Default"}] },
+    { id: "lightChaser", name: "Light Chaser", available: true, upgrades: [{"id":"default","name":"Default"}] }
   ];
 
   var FRAMES = [
@@ -709,6 +717,7 @@ var ptSSGData = (function () {
     { id: "candycane_frame", name: "Candycane Frame" },
     { id: "midsummer_frame", name: "Midsummer Frame" },
     { id: "sanctuary_frame", name: "Sanctuary Frame" },
+    { id: "fireworks_frame", name: "Fireworks Frame" },
     { id: "earthday_frame", name: "Earthday Frame" },
     { id: "football_frame", name: "Football Frame" },
     { id: "default_frame", name: "Default Frame" },
@@ -716,6 +725,7 @@ var ptSSGData = (function () {
     { id: "summer_frame", name: "Summer Frame" },
     { id: "winter_frame", name: "Winter Frame" },
     { id: "galaxy_frame", name: "Galaxy Frame" },
+    { id: "aurora_frame", name: "Aurora Frame" },
     { id: "plant_frame", name: "Plant Frame" },
     { id: "pride_frame", name: "Pride Frame" },
     { id: "glorx_frame", name: "Glorx Frame" },
@@ -761,6 +771,7 @@ var ptSSGData = (function () {
     { id: "pvp_leaderboard_10_frame", name: "Pvp Leaderboard 10 Frame" },
     { id: "pvp_leaderboard_11_frame", name: "Pvp Leaderboard 11 Frame" },
     { id: "pvp_leaderboard_12_frame", name: "Pvp Leaderboard 12 Frame" },
+    { id: "pvp_leaderboard_13_frame", name: "Pvp Leaderboard 13 Frame" },
     { id: "stpatrick_frame", name: "Stpatrick Frame" }
   ];
 
@@ -772,6 +783,7 @@ var ptSSGData = (function () {
     { id: "sandwich_graffiti_portrait", name: "Sandwich Graffiti Portrait" },
     { id: "sandwich_illustration_portrait", name: "Sandwich Illustration Portrait" },
     { id: "bubbletea_graffiti_portrait", name: "Bubbletea Graffiti Portrait" },
+    { id: "candycane_graffiti_portrait", name: "Candycane Graffiti Portrait" },
     { id: "ballerinatricky_portrait", name: "Ballerinatricky Portrait" },
     { id: "bobtheblob_graffiti_portrait", name: "Bobtheblob Graffiti Portrait" },
     { id: "bobtheblob_illustration_portrait", name: "Bobtheblob Illustration Portrait" },
@@ -821,11 +833,13 @@ var ptSSGData = (function () {
     { id: "ninja_graffiti_portrait", name: "Ninja Graffiti Portrait" },
     { id: "freshsnow_graffiti_portrait", name: "Freshsnow Graffiti Portrait" },
     { id: "tara_graffiti_portrait", name: "Tara Graffiti Portrait" },
+    { id: "kedisnowglimse_graffiti_portrait", name: "Kedisnowglimse Graffiti Portrait" },
     { id: "alexandre_stanoutfit_portrait", name: "Alexandre Stanoutfit Portrait" },
     { id: "mateosantocampooutfit_illustration_portrait", name: "Mateosantocampooutfit Illustration Portrait" },
     { id: "meihuabaobao_graffiti_portrait", name: "Meihuabaobao Graffiti Portrait" },
     { id: "whiterabbitnightshade_illustration_portrait", name: "Whiterabbitnightshade Illustration Portrait" },
     { id: "orionstarborn_illustration_portrait", name: "Orionstarborn Illustration Portrait" },
+    { id: "auraborealis_illustration_portrait", name: "Auraborealis Illustration Portrait" },
     { id: "mariemacaron_illustration_portrait", name: "Mariemacaron Illustration Portrait" },
     { id: "santigrafito_illustration_portrait", name: "Santigrafito Illustration Portrait" },
     { id: "queenofcards_illustration_portrait", name: "Queenofcards Illustration Portrait" },
@@ -865,6 +879,7 @@ var ptSSGData = (function () {
     { id: "berta_illustration_portrait", name: "Berta Illustration Portrait" },
     { id: "tasha_illustration_portrait", name: "Tasha Illustration Portrait" },
     { id: "jimbo_illustration_portrait", name: "Jimbo Illustration Portrait" },
+    { id: "flurf_illustration_portrait", name: "Flurf Illustration Portrait" },
     { id: "pins_illustration_portrait", name: "Pins Illustration Portrait" },
     { id: "kedi_illustration_portrait", name: "Kedi Illustration Portrait" },
     { id: "ruhi_illustration_portrait", name: "Ruhi Illustration Portrait" },
@@ -902,9 +917,9 @@ var ptSSGData = (function () {
   // null if a check failed — the UI shows "unknown" in that case
   // rather than a misleading guess.
   var VERSION_INFO = {
-    ourVersion: "3.72.0",
-    playStoreVersion: "3.72.20",
-    lastChecked: "2026-12-13T19:43:57.096Z"
+    ourVersion: "3.73.0",
+    playStoreVersion: "3.73.0",
+    lastChecked: "2026-12-14T10:30:04.543Z"
   };
 
   return {
