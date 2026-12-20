@@ -11,7 +11,7 @@
    Each character/hoverboard entry has an "available" flag — false
    means it was found in the datamined files but isn't actually
    released in-game yet. The UI hides these by default.
-   Last synced: 2026-12-19T20:02:16.768Z
+   Last synced: 2026-12-20T01:42:20.896Z
 ============================================================ */
 
 var ptSSGData = (function () {
@@ -917,9 +917,9 @@ var ptSSGData = (function () {
   // null if a check failed — the UI shows "unknown" in that case
   // rather than a misleading guess.
   var VERSION_INFO = {
-    ourVersion: "3.73.0",
+    ourVersion: null,
     playStoreVersion: "3.73.1",
-    lastChecked: "2026-12-19T20:02:16.769Z"
+    lastChecked: "2026-12-20T01:42:20.897Z"
   };
 
   return {
